@@ -8,6 +8,10 @@ I'm **Manas Mayank**, a disciplined and growth-oriented **BCA student** from
 
 I am focused on building **strong DSA foundations**, mastering **programming skills**, and preparing for a **professional software engineering career**.
 
+<p align="center">
+  <img src="./portrait.png" width="320" alt="manasmayanks portrait" />
+</p>
+
 ---
 
 
@@ -124,4 +128,3 @@ To become a **skilled software engineer**, contribute to **impactful projects**,
 
 ⭐ If you find this repository useful, consider **starring ⭐ it** and connecting with me.  
 Thank you for visiting 🚀💙
-
