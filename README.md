@@ -1,7 +1,3 @@
-<table>
-  <tr>
-    <td width="62%" valign="top">
-
 # 👨‍💻 Manas Mayank  
 ### BCA Student | Aspiring Software Engineer 🚀
 
@@ -12,12 +8,11 @@ I'm **Manas Mayank**, a disciplined and growth-oriented **BCA student** from
 
 I am focused on building **strong DSA foundations**, mastering **programming skills**, and preparing for a **professional software engineering career**.
 
-    </td>
-    <td width="38%" align="center" valign="middle">
-      <img src="./IMG_20261222_024538.jpg" width="230" alt="manasmayanks portrait" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/manasmayanks">
+    <img src="./IMG_20261222_024538.jpg" width="320" alt="manasmayanks portrait" />
+  </a>
+</p>
 
 ---
 
