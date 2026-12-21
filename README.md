@@ -9,8 +9,9 @@ I'm **Manas Mayank**, a disciplined and growth-oriented **BCA student** from
 I am focused on building **strong DSA foundations**, mastering **programming skills**, and preparing for a **professional software engineering career**.
 
 <p align="center">
-  <img src="./portrait.png" width="320" alt="manasmayanks portrait" />
+  <img src="./IMG_20261222_024538.jpg" width="320" alt="manasmayanks portrait" />
 </p>
+
 
 ---
 
